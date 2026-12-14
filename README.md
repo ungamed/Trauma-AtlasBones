@@ -2,9 +2,23 @@
 
 These are the bone meshes that the [T.R.A.U.M.A](https://github.com/ungamed) wound package bakes into a character's anatomy (its ADR-146, *bones from an anatomy atlas*). They are exported from the [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) atlas, which derives from [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html).
 
-**Licence:** the data is **CC BY-SA 4.0** ([LICENSE](LICENSE)); see [ATTRIBUTION.md](ATTRIBUTION.md) for the credits you must keep, and [CREDITS.txt](CREDITS.txt) for a block to paste into a product. The export script in `tools/` is MIT ([tools/LICENSE](tools/LICENSE)).
+## Licence, in short
 
-**Bakes:** anatomy volumes baked with this library are published in [`bakes/`](bakes/), under the same licence.
+| What | Licence |
+|---|---|
+| `atlas_bones.bytes` and everything in [`bakes/`](bakes/) | **CC BY-SA 4.0** ([LICENSE](LICENSE)) |
+| The export script in `tools/` | MIT ([tools/LICENSE](tools/LICENSE)) |
+
+**If you use the data or a bake, you must:**
+- **Credit both sources:** "Z-Anatomy" (CC BY-SA 4.0) and "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International". [CREDITS.txt](CREDITS.txt) is a ready-made block; [ATTRIBUTION.md](ATTRIBUTION.md) has the full credits and the list of changes.
+- **Share alike:** anything you make from it, such as an anatomy volume baked with these bones, is CC BY-SA 4.0 too. Code that loads the data, and a game that ships a bake, keep their own licences.
+- **Keep it open:** no encryption, DRM or extra terms that stop others using the data or the bakes as the licence allows.
+- **Bake only characters whose licence allows a CC BY-SA bake** (CC0, CC BY, CC BY-SA). Not paid or proprietary models. See [`bakes/README.md`](bakes/README.md).
+
+> [!WARNING]
+> **Z-Anatomy turns non-commercial in 2027.** Its licence document ([Z-LICENSE](https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit)) puts material it shared before 2027 under CC BY-SA 4.0 and material shared from 2027 under **CC BY-NC-SA 4.0**. This library comes from Z-Anatomy commit `6ffffec` (2026-10-27), so it stays CC BY-SA 4.0 and commercial use is allowed. **Never re-export from a newer Z-Anatomy commit** without checking its licence: it would make the library, and every bake, non-commercial.
+
+Not legal advice: this is the standard reading of CC BY-SA 4.0, checked against the upstream licence pages on 2026-12-14.
 
 ## What's here
 
