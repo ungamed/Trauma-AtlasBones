@@ -1,3 +1,6 @@
 *.bytes binary
 *.py text eol=lf
 *.md text eol=lf
+*.trauma binary
+*.tsv text eol=lf
+*.txt text eol=lf
