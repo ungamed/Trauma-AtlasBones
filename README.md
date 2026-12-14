@@ -2,7 +2,9 @@
 
 These are the bone meshes that the [T.R.A.U.M.A](https://github.com/ungamed) wound package bakes into a character's anatomy (its ADR-146, *bones from an anatomy atlas*). They are exported from the [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) atlas, which derives from [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html).
 
-**Licence:** the data is **CC BY-SA 4.0** ([LICENSE](LICENSE)); see [ATTRIBUTION.md](ATTRIBUTION.md) for the credits you must keep. The export script in `tools/` is MIT ([tools/LICENSE](tools/LICENSE)).
+**Licence:** the data is **CC BY-SA 4.0** ([LICENSE](LICENSE)); see [ATTRIBUTION.md](ATTRIBUTION.md) for the credits you must keep, and [CREDITS.txt](CREDITS.txt) for a block to paste into a product. The export script in `tools/` is MIT ([tools/LICENSE](tools/LICENSE)).
+
+**Bakes:** anatomy volumes baked with this library are published in [`bakes/`](bakes/), under the same licence.
 
 ## What's here
 
@@ -37,18 +39,20 @@ All the meshes are closed, with outward normals.
 
 ## Rebuilding it
 
-1. Download `Z-Anatomy.zip` from the Z-Anatomy repository, and extract `Z-Anatomy/Startup.blend`.
+1. Download `Z-Anatomy.zip` from the Z-Anatomy repository **at commit `6ffffec1d9b17ed3db355903bbd762582cb2328e`**, and extract `Z-Anatomy/Startup.blend`.
 2. Run Blender headless, with the file's own scripts disabled:
 
    ```
    blender -b --disable-autoexec Startup.blend --python tools/export_bones.py -- atlas_bones.bytes
    ```
 
+**Stay on that commit.** Z-Anatomy material shared from 2027 is non-commercial (CC BY-NC-SA 4.0); see [ATTRIBUTION.md](ATTRIBUTION.md). A rebuild from a newer commit needs its licence checked first.
+
 **This build:**
 - Z-Anatomy at commit `6ffffec1d9b17ed3db355903bbd762582cb2328e` (2026-10-27).
 - `Z-Anatomy.zip` sha256 begins `e029688545627bd0`.
 - Exported with Blender 5.1.1 on 2026-10-28.
-- `atlas_bones.bytes` sha256 begins `4bd5243e150df89f`.
+- `atlas_bones.bytes` sha256 `4bd5243e150df89f752b5e86c6760b59dd10c515b3b8f8f674e3d8e27d870f6e`.
 
 ## Using it with T.R.A.U.M.A
 
@@ -57,4 +61,4 @@ All the meshes are closed, with outward normals.
 
 The bake warps each bone onto the character's own fitted skeleton and bakes it into the anatomy volume.
 
-**Share-alike reaches the bakes:** a bake made with these bones derives from them, so it falls under CC BY-SA 4.0 too.
+**Share-alike reaches the bakes:** a bake made with these bones derives from them, so it falls under CC BY-SA 4.0 too. Bake only characters whose licence allows that (CC0 or CC BY / BY-SA 4.0), and publish each shipped bake in [`bakes/`](bakes/) by the rules there.

@@ -1,0 +1,16 @@
+Anatomy bone data
+-----------------
+Bone shapes in the wound anatomy come from Trauma Atlas Bones
+(https://github.com/ungamed/Trauma-AtlasBones), licensed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). It is adapted from:
+
+- "Z-Anatomy" by Kousaku Okubo, Gauthier Kervyn and the Z-Anatomy contributors,
+  CC BY-SA 4.0 (https://github.com/Z-Anatomy/Models-of-human-anatomy)
+- "BodyParts3D, (c) The Database Center for Life Science licensed under
+  CC Attribution 4.0 International"
+  (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/)
+
+Changes: bone meshes extracted and converted, warped onto each character's
+skeleton and baked into its anatomy volume. The baked anatomy volumes are
+CC BY-SA 4.0 and are published unencrypted at
+https://github.com/ungamed/Trauma-AtlasBones/tree/main/bakes
